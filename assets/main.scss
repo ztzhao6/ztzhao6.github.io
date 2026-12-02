@@ -1,0 +1,21 @@
+---
+---
+
+// Load the full minima theme stylesheet.
+// This file overrides the theme's assets/main.scss, which contains only
+// the front matter and this same import; everything below is our addition.
+@import "minima";
+
+// Center the footer content (currently just the GitHub link):
+// remove the theme's float/width on .footer-col and center the row.
+.site-footer .footer-col-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-left: 0;
+}
+
+.site-footer .footer-col {
+  float: none;
+  width: auto;
+  padding-left: 0;
+}

@@ -6,11 +6,11 @@
 // the front matter and this same import; everything below is our addition.
 @import "minima";
 
-// Center the footer content (currently just the GitHub link):
-// remove the theme's float/width on .footer-col and center the row.
+// Right-align the footer content (currently just the GitHub link):
+// remove the theme's float/width on .footer-col and push the row to the right.
 .site-footer .footer-col-wrapper {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   margin-left: 0;
 }
 
